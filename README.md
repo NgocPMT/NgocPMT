@@ -1,4 +1,10 @@
-## Hi there 👋
+Hi, I'm Nathan. A software engineer based in Viet Nam.
+
+My main tech stack is React, Typescript, ExpressJS/NestJS, PostgreSQL and AWS.
+
+I'm grateful for cats and music. 
+
+Nice to meet you 🫡.
 
 <!--
 **NgocPMT/NgocPMT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
