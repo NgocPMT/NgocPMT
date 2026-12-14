@@ -1,4 +1,4 @@
-Hi, I'm Nathan. A software engineer based in Viet Nam.
+Hi, I'm Nathan, a software engineer based in Viet Nam.
 
 My main tech stack is React, Typescript, ExpressJS/NestJS, PostgreSQL and AWS.
 
